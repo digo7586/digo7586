@@ -18,12 +18,12 @@ Crio sites e sistemas para negócios locais
 
 ## 🚀 Sobre mim
 
-Sou analista de sistemas e desenvolvedor web, à frente da **DomingosTech & Code**. Crio **sites e sistemas para negócios locais** — cardápios online, landing pages e ferramentas que ajudam empresas da região a vender e atender melhor pela internet.
+Sou analista de sistemas e desenvolvedor web, à frente da **DomingosTech & Code**. Crio **sites e sistemas sob medida para empresas** — soluções e ferramentas que ajudam negócios da região a vender e atender melhor pela internet.
 
 No dia a dia, trabalho com **IA para criar, automatizar tarefas e acelerar a entrega**, sempre com revisão humana em cada projeto.
 
-- 🍕 Desenvolvo o **Cardápio Online**, sistema de pedidos para lanchonetes, pizzarias e hamburguerias
-- 🏋️ Crio sites para academias, oficinas e prestadores de serviço
+- 💻 Sites e sistemas sob medida para empresas e negócios locais
+- ⚙️ Automação de tarefas e processos do dia a dia
 - 🔍 Foco em aparecer no Google: SEO local, página rápida e botão direto pro WhatsApp
 - 💬 Aberto a novos projetos
 
