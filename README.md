@@ -2,7 +2,9 @@
 
 # Olá, eu sou o Diego Domingos Silva 👋
 
-### Desenvolvedor Web · Crio sites e sistemas para negócios locais
+### 💻 DomingosTech & Code · Desenvolvedor Web
+
+Crio sites e sistemas para negócios locais
 
 [![Portfólio](https://img.shields.io/badge/🌐_Portfólio-digo7586.github.io-2563EB?style=for-the-badge)](https://digo7586.github.io/DomingosTech/)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-(19)_99604--2597-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/5519996042597)
@@ -16,7 +18,7 @@
 
 ## 🚀 Sobre mim
 
-Sou analista de sistemas e desenvolvedor web. Crio **sites e sistemas para negócios locais** — cardápios online, landing pages e ferramentas que ajudam empresas da região a vender e atender melhor pela internet.
+Sou analista de sistemas e desenvolvedor web, à frente da **DomingosTech & Code**. Crio **sites e sistemas para negócios locais** — cardápios online, landing pages e ferramentas que ajudam empresas da região a vender e atender melhor pela internet.
 
 No dia a dia, trabalho com **IA para criar, automatizar tarefas e acelerar a entrega**, sempre com revisão humana em cada projeto.
 
